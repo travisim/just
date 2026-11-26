@@ -240,7 +240,7 @@ most Windows users.)
     <tr>
       <td><a href=https://www.openbsd.org>OpenBSD</a></td>
       <td><a href=https://www.openbsd.org/faq/faq15.html>pkg_*</a></td>
-      <td><a href=https://cvsweb.openbsd.org/cgi-bin/cvsweb/ports/sysutils/just>just</a></td>
+      <td><a href=https://cvsweb.openbsd.org/ports/sysutils/just/>just</a></td>
       <td><code>pkg_add just</code></td>
     </tr>
   </tbody>
@@ -306,7 +306,7 @@ most Windows users.)
     </tr>
     <tr>
       <td><a href=https://getsol.us>Solus</a></td>
-      <td><a href=https://getsol.us/articles/package-management/basics/en>eopkg</a></td>
+      <td><a href=https://help.getsol.us/docs/user/package-management/basics/>eopkg</a></td>
       <td><a href=https://dev.getsol.us/source/just/>just</a></td>
       <td><code>eopkg install just</code></td>
     </tr>

@@ -138,7 +138,7 @@ list:
   <tr>
     <td><a href="https://www.archlinux.org">Arch Linux</a></td>
     <td><a href="https://wiki.archlinux.org/title/Pacman">pacman</a></td>
-    <td><a href="https://archlinux.org/packages/community/x86_64/just/">just</a></td>
+    <td><a href="https://archlinux.org/packages/extra/x86_64/just/">just</a></td>
     <td><code>pacman -S just</code></td>
   </tr>
   <tr>
@@ -155,7 +155,7 @@ list:
   </tr>
   <tr>
     <td><a href="https://getsol.us">Solus</a></td>
-    <td><a href="https://getsol.us/articles/package-management/basics/en">eopkg</a></td>
+    <td><a href="https://help.getsol.us/docs/user/package-management/basics/">eopkg</a></td>
     <td><a href="https://dev.getsol.us/source/just/">just</a></td>
     <td><code>eopkg install just</code></td>
   </tr>
